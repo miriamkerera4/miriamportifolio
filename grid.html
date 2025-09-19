@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio with Scrolling Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    .portfolio {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .portfolio h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .portfolio-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      justify-content: center;
+      align-items: stretch;
+    }
+
+    .portfolio-item {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 20px;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .scroll-gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+
+    .image-box {
+      width: 100%;
+      height: 200px; /* preview window */
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transform: translateY(0);
+      transition: transform 8s linear;
+    }
+
+    /* When hovering project card, scroll all images */
+    .portfolio-item:hover .image-box img {
+      transform: translateY(-100%);
+    }
+
+    .portfolio-text {
+      margin-top: 20px;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    .portfolio-text a {
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s;
+    }
+
+    .portfolio-text a:hover {
+      color: #e63946;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .image-box {
+        height: 180px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .image-box {
+        height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+ <!-- NAV -->
+  <nav class="nav">
+    <!-- Mobile toggle -->
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Backdrop -->
+    <div class="backdrop" id="backdrop" hidden></div>
+
+
+
+    <!-- Links -->
+    <ul class="nav-links" id="primaryNav" role="menu">
+      <li><a href="est.html" class="active" data-i18n="nav_home">Home</a></li>
+      <li><a href="about.html" data-i18n="nav_who">About Me</a></li>
+      <li><a href="project.html" data-i18n="nav_what">Projects</a></li>
+      <li><a href="testimonials.html" data-i18n="nav_what">Testimonials</a></li>
+      <li><a href="services.html" data-i18n="nav_involved">Services</a></li>
+      <li><a href="contact.html" >Contact Me</a></li>
+      
+    </ul>
+
+
+     <!-- Logo -->
+  <a href="#" class="logo">
+    <i class="fas fa-code"></i>Miriam K
+  </a>
+
+  </nav> 
+
+  <section class="portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="portfolio-container">
+
+      <!-- Project 1 -->
+      <div class="portfolio-item">
+        <div class="scroll-gallery">
+          <div class="image-box"><img src="https://i.ibb.co/GPq8k5P/travel.png" alt="Project 1 Screenshot 1"></div>
+          <div class="image-box"><img src="https://i.ibb.co/NjgFkn7/homecare.png" alt="Project 1 Screenshot 2"></div>
+          <div class="image-box"><img src="https://i.ibb.co/QXn7wr5/food.png" alt="Project 1 Screenshot 3"></div>
+          <div class="image-box"><img src="https://i.ibb.co/TkPStb6/portfolio.png" alt="Project 1 Screenshot 4"></div>
+        </div>
+        <div class="portfolio-text">
+          <a href="https://example1.com" target="_blank">Visit Project 1</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="portfolio-item">
+        <div class="scroll-gallery">
+          <div class="image-box"><img src="https://i.ibb.co/GPq8k5P/travel.png" alt="Project 2 Screenshot 1"></div>
+          <div class="image-box"><img src="https://i.ibb.co/NjgFkn7/homecare.png" alt="Project 2 Screenshot 2"></div>
+          <div class="image-box"><img src="https://i.ibb.co/QXn7wr5/food.png" alt="Project 2 Screenshot 3"></div>
+          <div class="image-box"><img src="https://i.ibb.co/TkPStb6/portfolio.png" alt="Project 2 Screenshot 4"></div>
+        </div>
+        <div class="portfolio-text">
+          <a href="https://example2.com" target="_blank">Visit Project 2</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="portfolio-item">
+        <div class="scroll-gallery">
+          <div class="image-box"><img src="https://i.ibb.co/GPq8k5P/travel.png" alt="Project 3 Screenshot 1"></div>
+          <div class="image-box"><img src="https://i.ibb.co/NjgFkn7/homecare.png" alt="Project 3 Screenshot 2"></div>
+          <div class="image-box"><img src="https://i.ibb.co/QXn7wr5/food.png" alt="Project 3 Screenshot 3"></div>
+          <div class="image-box"><img src="https://i.ibb.co/TkPStb6/portfolio.png" alt="Project 3 Screenshot 4"></div>
+        </div>
+        <div class="portfolio-text">
+          <a href="https://example3.com" target="_blank">Visit Project 3</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

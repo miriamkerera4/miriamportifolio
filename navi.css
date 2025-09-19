@@ -1,0 +1,53 @@
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f7f7; /* adjust to match your theme */
+  padding: 10px 30px;
+}
+
+/* Logo styling */
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #ff2d75; /* pink logo color */
+  text-decoration: none;
+}
+
+/* Optional gear/code icon next to text */
+.navbar .logo i {
+  margin-right: 8px;
+  font-size: 22px;
+  color: #555; /* grey to balance with pink */
+}
+
+/* Navbar links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  margin: 0 15px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #ff2d75; /* hover/active pink */
+}

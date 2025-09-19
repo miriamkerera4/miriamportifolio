@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Footer Section</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Raleway', sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    /* Call to Action Section */
+    .cta {
+      text-align: center;
+      padding: 50px 20px;
+      border: 2px solid #e50914;
+      border-radius: 10px;
+      margin: 30px auto;
+      max-width: 1000px;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .cta p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .cta button {
+      background: linear-gradient(to right, #e50914, #ff3333);
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .cta button:hover {
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 40px 20px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-logo {
+      color: white;
+    }
+
+    .footer-logo h3 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+
+    .footer-logo p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .social-icons a {
+      margin-right: 10px;
+      color: #e50914;
+      font-size: 1.2rem;
+      text-decoration: none;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links ul li {
+      margin: 8px 0;
+    }
+
+    .footer-links ul li a {
+      text-decoration: none;
+      color: #ccc;
+      transition: color 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #e50914;
+    }
+
+    .footer-info p {
+      margin: 8px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-info i {
+      margin-right: 8px;
+      color: #e50914;
+    }
+
+    /* Bottom Bar */
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #333;
+      font-size: 0.85rem;
+      color: #888;
+    }
+
+    .footer-bottom a {
+      color: #e50914;
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .cta h2 {
+        font-size: 1.5rem;
+      }
+      .cta p {
+        font-size: 0.9rem;
+      }
+    }
+
+    @keyframes neon{
+  0%,100%{box-shadow:0 0 0 0 rgba(255,46,126,.0), 0 0 45px 8px rgba(255,46,126,.25), 0 0 120px 24px rgba(255,31,154,.15)}
+  50%{box-shadow:0 0 0 22px rgba(255,46,126,.10), 0 0 70px 12px rgba(255,46,126,.35), 0 0 180px 34px rgba(255,31,154,.22)}
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Call To Action -->
+  <section class="cta">
+    <h2>Looking to Create a Website?</h2>
+    <p>Contact Website Designer Nigeria - Top Web Design Company in Lagos. We develop the best web apps!</p>
+    <button>GET STARTED NOW</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <h3>WEBSITE DESIGNER NIGERIA</h3>
+        <p>Website Designer Nigeria is a web design company in Lagos & Abuja that offers website development services. We are the best web designers in Nigeria.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Our Services</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-phone"></i> 08148882303</p>
+        <p><i class="fas fa-envelope"></i> contact@websitedesigner.ng</p>
+      </div>
+
+      <div class="footer-info">
+        <h3>Our Offices</h3>
+        <p>Otta road, Ijora Olopa, Lagos</p>
+        <p>Jabi, Gwarinpa 900108, F.C.T Abuja</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 <a href="#">Website Designer Nigeria</a>. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <!-- FontAwesome Icons -->
+  <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+</body>
+</html>

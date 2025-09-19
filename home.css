@@ -1,0 +1,214 @@
+
+ /* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #e50914;
+  font-size: 1.1rem;
+}
+
+.logo i {
+  margin-right: 8px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li {
+  margin-left: 20px;
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #e50914;
+}
+
+/* Dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  list-style: none;
+  padding: 10px 0;
+}
+
+.dropdown-content li {
+  padding: 5px 20px;
+}
+
+.dropdown-content li a {
+  color: #333;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Hero Section */
+    .zhero {
+      position: relative;
+      width: 100%;
+      height: auto;
+      background: url('testmo1.jpg') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: left;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .zhero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(180, 0, 0, 0.65);
+      z-index: 1;
+    }
+
+    .zhero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .zhero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .zhero p {
+      font-size: 1.2rem;
+      margin-top: 15px;
+      color: #eaeaea;
+    }
+
+    /* Buttons */
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      border-radius: 25px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-email {
+      background: #ff4d4d;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 25px;
+      border: none;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+
+    .btn-email:hover {
+      background: #e60000;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 25px;
+      border: none;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+
+    .btn-whatsapp:hover {
+      background: #128c7e;
+    }
+
+    /* Floating WhatsApp Icon */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: #25d366;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+      animation: pulse 2s infinite;
+      z-index: 999;
+    }
+
+    .whatsapp-float img {
+      width: 35px;
+      height: 35px;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .zhero h1 { font-size: 2.5rem; }
+      .zhero p { font-size: 1rem; }
+    }
+
+    @media (max-width: 768px) {
+      .zhero {
+        text-align: center;
+        padding: 40px 20px;
+      }
+      .buttons {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .zhero h1 { font-size: 1.8rem; }
+      .zhero p { font-size: 0.9rem; }
+      .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+      }
+    }
